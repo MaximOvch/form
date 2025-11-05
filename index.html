@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="php" href="form.php">
+</head>
+
+<body>
+
+    <form action="form.php" method="post">
+
+        <div class="formData">
+            <label for="username">Full name</label>
+            <input type="text" id="username" name="username" required>
+        </div>
+
+        <div class="formData">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="formData">
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+        </div>
+
+        <div class="formData">
+            <label for="password">Confirm Password</label>
+            <input type="password" id="confirm_password" name="confirm_password" required>
+        </div>
+
+        <div class="formData">
+            <label> Select gender</label>
+            <div class="gender">
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Man</label>
+                <input type="radio" name="gender" id="female" value="female" required>
+                <label for="female">Woman</label>
+            </div>
+        </div>
+
+        <div class="formData">
+            <label for="birthdate">Birthdate</label>
+            <input type="date" id="birthdate" name="birthdate" required>
+        </div>
+
+        <div class="formData">
+            <label for="course">Course</label>
+            <select id="course" name="course" size="1">
+                <option value="Choose your course">Choose your course</option>
+                <option value="Front-End">Front-End</option>
+                <option value="Back-End">Back-End</option>
+                <option value="Project Management">Project Management</option>
+                <option value="QA Manual">QA Manual</option>
+            </select>
+        </div>
+
+        <div class="formData">
+            <label for="adress">Adress</label>
+            <textarea name="adress" id="adress" rows="3" cols="25" placeholder="City, region, city/town, street"
+                required></textarea>
+        </div>
+
+        <div class="accept">
+            <input type="checkbox" name="terms" id="terms" value="accepted" required>
+            <label for="terms">I accept the terms and conditions</label>
+        </div>
+
+        <div class="buttons">
+            <input type="reset" value="Clear form">
+            <button type="submit">Submit</button>
+        </div>
+
+    </form>
+
+</body>
+
+</html>

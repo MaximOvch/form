@@ -1,0 +1,49 @@
+form {
+    width: 450px;
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 20px auto;
+}
+
+.formData {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.formData label {
+    flex: 0 0 40%;
+    margin-right: 10px;
+    text-align: left;
+}
+
+.formData input:not([type="reset"]),
+.formData select,
+.formData textarea,
+.formData .gender {
+    flex: 1;
+    box-sizing: border-box;
+}
+
+.accept {
+    margin-bottom: 15px;
+    color: #747474;
+}
+
+.buttons {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+}
+
+.buttons input[type="reset"],
+.buttons button {
+    padding: 6px 12px;
+    width: 120px;
+    cursor: pointer;
+    font-size: 16px;
+}
